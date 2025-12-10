@@ -1,0 +1,6 @@
+commands.md
+.dockerignore
+docker-compose.yml
+Dockerfile
+.gitignore
+./postgres
